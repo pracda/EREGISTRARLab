@@ -1,0 +1,10 @@
+# backend
+eregistrar-backend/target/
+# frontend
+eregistrar-frontend/node_modules/
+eregistrar-frontend/dist/
+eregistrar-frontend/.angular/
+# IDE
+.idea/
+*.iml
+.vscode/

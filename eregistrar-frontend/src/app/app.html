@@ -1,0 +1,11 @@
+<nav class="navbar">
+  <span class="brand">Prasiddha's eRegistrar</span>
+  <ul class="nav-links">
+    <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a></li>
+    <li><a routerLink="/students" routerLinkActive="active">List Students</a></li>
+    <li><a routerLink="/students/add" routerLinkActive="active">Register Student</a></li>
+  </ul>
+</nav>
+<main class="container">
+  <router-outlet></router-outlet>
+</main>

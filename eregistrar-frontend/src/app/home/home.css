@@ -1,0 +1,7 @@
+.hero { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 40px; text-align: center; }
+.hero h1 { color: #14532d; margin-top: 0; }
+.hero p { color: #52606d; max-width: 620px; margin: 12px auto 24px; line-height: 1.6; }
+.actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 10px 22px; border-radius: 8px; text-decoration: none;
+       border: 1px solid #2f855a; color: #2f855a; font-weight: 600; }
+.btn-primary { background: #2f855a; color: #fff; }

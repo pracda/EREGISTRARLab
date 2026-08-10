@@ -1,0 +1,45 @@
+<h2>Registered Students</h2>
+
+<div class="toolbar">
+  <div class="search">
+    <input type="text" [(ngModel)]="keyword" placeholder="Search by name or student number"
+           (keyup.enter)="search()" />
+    <button (click)="search()">Search</button>
+    <button class="ghost" (click)="clearSearch()">Clear</button>
+  </div>
+  <a class="btn-primary" routerLink="/students/add">+ Register Student</a>
+</div>
+
+@if (error) { <p class="error">{{ error }}</p> }
+@if (loading) { <p>Loading…</p> }
+
+@if (!loading && students.length === 0) {
+  <p class="empty">No students found.</p>
+} @else {
+  <table>
+    <thead>
+      <tr>
+        <th>#</th><th>Student Number</th><th>First</th><th>Middle</th><th>Last</th>
+        <th>CGPA</th><th>Enrollment Date</th><th>International</th><th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (s of students; track s.studentId) {
+        <tr>
+          <td>{{ s.studentId }}</td>
+          <td>{{ s.studentNumber }}</td>
+          <td>{{ s.firstName }}</td>
+          <td>{{ s.middleName }}</td>
+          <td>{{ s.lastName }}</td>
+          <td>{{ s.cgpa }}</td>
+          <td>{{ s.enrollmentDate }}</td>
+          <td>{{ s.international ? 'Yes' : 'No' }}</td>
+          <td class="actions">
+            <a class="btn edit" [routerLink]="['/students/edit', s.studentId]">Edit</a>
+            <button class="btn del" (click)="deleteStudent(s)">Delete</button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+}

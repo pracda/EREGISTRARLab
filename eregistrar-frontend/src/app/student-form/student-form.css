@@ -1,0 +1,15 @@
+h2 { color: #14532d; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 28px; max-width: 520px; }
+.field { margin-bottom: 16px; display: flex; flex-direction: column; gap: 6px; }
+label { font-weight: 600; color: #334155; }
+.req { color: #c53030; }
+input[type="text"], input:not([type]), input[type="number"], input[type="date"] {
+  padding: 9px 11px; border: 1px solid #cbd5e0; border-radius: 6px; font-size: 0.95rem;
+}
+.radio-group { display: flex; gap: 20px; }
+.radio-group label { font-weight: 400; display: flex; align-items: center; gap: 6px; }
+.buttons { display: flex; gap: 12px; margin-top: 8px; }
+.btn-primary { background: #2f855a; color: #fff; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn-primary:disabled { background: #9ae6b4; cursor: not-allowed; }
+.btn-cancel { padding: 10px 22px; border-radius: 8px; border: 1px solid #cbd5e0; color: #475569; text-decoration: none; }
+.error { color: #c53030; font-weight: 600; }
